@@ -15,7 +15,7 @@ Check out my [portfolio](https://leebomin.github.io/) for project details.
 
 <br clear="right"/>
 
-`commits 241` · `projects 8` · `contributed 1`
+`commits 250` · `projects 8` · `contributed 1`
 
 #### `01` Stack
 
